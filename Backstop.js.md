@@ -14,4 +14,4 @@ Fuente: [Backstop Js](https://www.seedem.co/es/blog/3-pasos-para-realizar-prueba
 
 ## Contras:
 1. Requiere la revisión de un tester para identificar los cambios puntuales entre paginas.
-2. Los resultados no son tan intuitivos o sencillos de identificar ya que se resalta en un color purpura muy fuerte la zona donde se presenta la diferencia.
+2. Los resultados no son tan intuitivos o sencillos de identificar ya que se resalta en un color purpura muy fuerte la zona donde se presenta la diferencia, no brindando mayor información que el resalte de la zona.

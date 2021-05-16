@@ -3,3 +3,5 @@
 |----------------|----------------------|--------------------|
 |Kraken|E2E|[Kraken](KRAKEN)|
 |Cypress|E2E|[Cypress](Cypress)|
+|Backstop JS|Vre|[Backstop JS](Backstop-JS)|
+|Resemble JS|Vre|[Resemble JS](Resemble-JS)|
